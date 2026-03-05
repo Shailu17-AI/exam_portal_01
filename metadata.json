@@ -1,0 +1,5 @@
+{
+  "name": "Exam Portal",
+  "description": "A comprehensive exam management system frontend with dashboard, student details, exam setup, and reporting features.",
+  "requestFramePermissions": []
+}
